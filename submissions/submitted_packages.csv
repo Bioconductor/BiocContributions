@@ -153,7 +153,7 @@ WithinHostExperiment,CuiweiG/WithinHostExperiment,CuiweiG,199,9e659ffdb7cb02bf9c
 paweh,akilanthony/paweh,akilanthony,202,1587c4e7e5899956a986e87123c1542840221e11,0.99.0,0.99.0
 cascadeR,NICHD-BSPC/cascadeR,mitraak,203,5b38b273677d0c3be3de484ae2db2faa9a1512e3,0.99.1,0.99.1
 panpathAudit,gkanogiannis/panpathAudit,gkanogiannis,204,ef2a1766107bf9e2f7dd9e374ee451e8402a514b,0.99.3,0.99.3
-loopQTL,rhielab/loopQTL,Tim-wuuu,206,2425f743808f2b3452966f295e6aca4f5bd2c8f6,0.99.2,0.99.2
+loopQTL,rhielab/loopQTL,Tim-wuuu,206,ccf73ebc9668340735809c62c6593a5d20cc8b4b,0.99.3,0.99.3
 enviPathR,enviPath/enviPathR,RiboRings,207,f88082d53abcdae046d4da03f303c4d3eee0737c,0.99.0,0.99.0
 thyroidBRS,camilasauria/thyroidBRS,hachepunto,208,7a2e85246e4277dbc3779f17d9cb282c424ba635,0.99.6,0.99.6
 PACE,ecool50/PACE,ecool50,209,d40461a174d9e526a1186bfc51921099259719d6,0.99.20,0.99.20
@@ -197,7 +197,7 @@ MacrophageFramework,AlessandroPalma-hub/MacrophageFramework,AlessandroPalma-hub,
 fuzzyCell,shreyarajeshrao/fuzzyCell,shreyarajeshrao,255,4f7eca6ef12e16fc7e34049a6a21cc687f81182a,0.99.1,0.99.1
 alabaster.treese,microbiome/alabaster.treese,TuomasBorman,256,3b36e901884ec7ae1ad27165401d4fd142495255,0.99.0,0.99.0
 RGenEDA,mikemartinez99/RGenEDA,mikemartinez99,257,74da9a9dc06243fa9a768e859c278ed80bfa2cc0,0.99.0,0.99.0
-bigWig,guertinlab/bigWig,guertinlab,258,41335a4fec8c1b27c5016f9e1be89bed36fde8a0,0.99.13,0.99.13
+bigWig,guertinlab/bigWig,guertinlab,258,ead2476bf745e42952cff2283b6fea04b5bef8ad,0.99.14,0.99.14
 IsoNetAnalyzeR,IsoformAnalysisGroup/IsoNetAnalyzeR,dskanakoglou,259,0cb548bb2705b6e499be33e62b0e705c4605fdd5,0.99.2,0.99.2
 R4AOP,SidraAdil/R4AOP,SidraAdil,260,eb071472349b3f7395850e7c21a2553db5466696,0.99.0,0.99.0
 apbCatalogR,anndata-omics-bridge/apbCatalogR,wolski,261,4573ef2fdc3d45421854125be43c2158f21fae94,0.99.4,0.99.4
