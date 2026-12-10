@@ -209,7 +209,7 @@ bgnormR,BhuvaLab/bgnormR,bhuvad,267,f00c8046b507411b762c93af91839f88e34bf232,0.9
 repli,dzijlmans/repli,dzijlmans,270,1b34d069e664daac36145ebbd065f1bc1a01fe8e,0.99.0,0.99.0
 exploreDE,fgcz/exploreDE,wolski,271,12714c093944c75b55446d3c4dab079e3ae132ae,0.99.0,0.99.0
 SACAT,Statwright/SACAT,yiqianomics,272,fd41102142a72d8c8caa71b7a879b64ca7ccaeb9,0.99.4,0.99.4
-looOmics,btanay041/looOmics,btanay041,273,f7d4f0dd8a124021f2846ca9bef59bdd797063eb,0.99.4,0.99.4
+looOmics,btanay041/looOmics,btanay041,273,0110bfc8a4d057e56234e19f984a0bce432be132,0.99.5,0.99.5
 GOxploreR,shaileshtripathi/GOxploreR,shaileshtripathi,274,1e1810bd9bcdb488f3e6795680e7809e00483a65,0.99.0,0.99.0
 omicslog,tidyomics/omicslog,jdhenaos,275,d90be2c820ee6ff28c92f86833df8890db4d5c46,0.99.1,0.99.1
 spiSEE,RighelliLab/spiSEE,emiledvn,276,acdadf0610f06ee8100aabeb6b2c759cbcbc00ef,0.99.3,0.99.3
@@ -230,7 +230,7 @@ RscDRS,sinar9776/RscDRS,sinar9776,291,43e258582bf395acd9d02095c5950e72396de49f,0
 DrugScreenExplorer,Lu-Group-UKHD/DrugScreenExplorer,for-hyde,292,15e8f1d6b28d0c0d25328d07b71f5ed1d311371a,0.99.0,0.99.0
 omicidxr,seandavi/omicidxr,seandavi,293,a71581f7c729c1c96d799f61cda421498a4e543d,0.99.0,0.99.0
 cytoGateR,SydneyBioX/cytoGateR,yulijia,294,372bab671ae1bb03e49b5763138500561f7ed8b2,0.99.1,0.99.1
-ScIGMA,pawlakG/ScIGMA,pawlakG,295,ac3fa619b6691e3e6b0754d0a6c6c793703e8fcc,0.99.21,0.99.21
+ScIGMA,pawlakG/ScIGMA,pawlakG,295,9049b1aff94528c4f7b1312647c7ddf89c664371,0.99.22,0.99.22
 spaSim3D,TrigosTeam/spaSim3D,davele23,296,64203879829ef763e6cda0d4c86da9e999bde8a8,0.99.1,0.99.1
 fourCprimeR,DrierLab/fourCprimeR,yotamdrier,297,6251d93dfdac4a7de3231ebc4f033af14086ffbd,0.99.0,0.99.0
 embedome,Yixuan39/embedome,Yixuan39,298,468147237bc169351f355085d083bf55b4c45790,0.99.0,0.99.0
