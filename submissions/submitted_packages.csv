@@ -223,7 +223,7 @@ methylVCF,xec-cm/methylVCF,xec-cm,284,a0630dbc1b025a1d371d1e5451c1661a900ebc92,0
 TriGer,MATRIX-Research-Lab/TriGer,FrederickHuangLin,285,70918f09cc7324af5ad6a51eab375e7403e0ff20,0.99.1,0.99.1
 geneSetSimplifyR,IsoformAnalysisGroup/geneSetSimplifyR,chihs-dtu,286,c85a885c5d300271b9e00618113dd5f76eb6e47f,0.99.1,0.99.1
 MetVAE,MATRIX-Research-Lab/MetVAE,FrederickHuangLin,287,670edb5372f8afd4b736ab7f8ff1f4594691a1bf,0.99.1,0.99.1
-basicBulk,Genentech/basicBulk,ben-laufer,288,3167b70749abff3eb7dcbf341fb793ead8009713,0.99.0,0.99.0
+basicBulk,Genentech/basicBulk,ben-laufer,288,115c33a0ce1e6450451d3fa218bc0afc0fcd14db,0.99.1,0.99.1
 Ropenbabel,girke-lab/Ropenbabel,khoran,289,3df707f409c56c7694846524e63d920dc3913fc0,0.99.0,0.99.0
 ABCatlasR,me37uday/ABCatlasR,mahdi-komeili99,290,1eeaed16d53400eb4ff5df59b8e6529c4fe14c20,0.99.0,0.99.0
 RscDRS,sinar9776/RscDRS,sinar9776,291,43e258582bf395acd9d02095c5950e72396de49f,0.99.0,0.99.0
